@@ -1,1 +1,1 @@
-# WindMillWangMaiAdapter-spm
+# WindMillWangMaiAdapter
